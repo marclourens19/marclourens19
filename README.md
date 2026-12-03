@@ -2,8 +2,6 @@
 
 Computer science student in South Africa. I build backends, games and tools for learning Japanese.
 
-<img src="./assets/terminal.svg" width="100%" alt="A terminal introducing Joshua: a computer science student in South Africa who works on backend systems, game development and tools for learning Japanese, with four projects, and Skoura 0.1.0-alpha.1 just released.">
-
 ### Tools I use
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,nodejs,electron,html,css,cs,dotnet,godot,c,cpp,py,postgres,git,github,windows&perline=15" alt="JavaScript, Node.js, Electron, HTML, CSS, C#, .NET, Godot, C, C++, Python, PostgreSQL, Git, GitHub and Windows"></a>
